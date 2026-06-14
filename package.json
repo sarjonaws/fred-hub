@@ -18,7 +18,7 @@
   },
   "license": "ISC",
   "dependencies": {
-    "@sarjonaws/fred": "file:../code-analyzer",
+    "@sarjonaws/fred": "https://github.com/sarjonaws/fred/releases/download/v0.1.1/sarjonaws-fred-0.1.1.tgz",
     "commander": "^15.0.0",
     "express": "^5.2.1"
   },
